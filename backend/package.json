@@ -1,0 +1,15 @@
+{
+  "name": "estagio-backend",
+  "version": "1.0.0",
+  "description": "Back-end do protótipo de gestão de estágio acadêmico (sem dependências obrigatórias)",
+  "main": "src/servidor.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/servidor.js",
+    "dev": "node --watch src/servidor.js",
+    "test": "node --test"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^11.0.0"
+  }
+}

@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f4f6f8; color: #1f2933; }
+h1, h2, h3 { margin: 0.4em 0; }
+button { cursor: pointer; border: 0; border-radius: 6px; padding: 8px 14px; background: #1f7a4d; color: #fff; font-size: 0.95rem; }
+button.secundario { background: #e4e7eb; color: #1f2933; }
+button.link { background: none; color: #1f7a4d; padding: 0; text-decoration: underline; }
+input, select, textarea { padding: 8px; border: 1px solid #cbd2d9; border-radius: 6px; font: inherit; width: 100%; }
+label { display: block; margin-bottom: 10px; font-size: 0.9rem; }
+label input, label select, label textarea { margin-top: 4px; }
+.cartao { background: #fff; border-radius: 10px; padding: 18px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1); margin: 12px 0; }
+.centro { max-width: 420px; margin: 40px auto; }
+.topo { display: flex; gap: 16px; align-items: center; justify-content: space-between; background: #1f7a4d; color: #fff; padding: 10px 20px; }
+.topo button { background: #fff; color: #1f7a4d; }
+.abas { display: flex; gap: 4px; background: #fff; padding: 8px 20px 0; border-bottom: 1px solid #cbd2d9; flex-wrap: wrap; }
+.abas button { background: none; color: #52606d; border-radius: 6px 6px 0 0; }
+.abas button.ativa { background: #e6f4ec; color: #1f7a4d; font-weight: 600; }
+.conteudo { max-width: 900px; margin: 0 auto; padding: 16px 20px; }
+.filtros { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+.filtros > * { flex: 1 1 160px; width: auto; }
+.lista { list-style: none; padding: 0; }
+.lista li { display: flex; justify-content: space-between; gap: 12px; align-items: center; background: #fff; border-radius: 8px; padding: 12px 14px; margin-bottom: 8px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); }
+.acoes { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.acoes input { width: 190px; }
+.erro { color: #b42318; }
+.ok { color: #1f7a4d; }
+.dica { margin-top: 12px; font-size: 0.85rem; color: #52606d; }
+.selo { font-size: 0.75rem; padding: 2px 8px; border-radius: 10px; background: #e4e7eb; }
+.selo.Aprovada, .selo.Aprovado, .selo.Aberta, .selo.Em-andamento, .selo.Concluído { background: #d3f0e0; color: #0b5132; }
+.selo.Reprovada, .selo.Rejeitado, .selo.Encerrada, .selo.Cancelado { background: #fde1de; color: #8a1c13; }
+@media (max-width: 600px) { .lista li { flex-direction: column; align-items: flex-start; } }

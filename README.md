@@ -3,6 +3,11 @@
 Plataforma web que unifica a busca de vagas, as candidaturas e o acompanhamento do estágio, conectando **Estudante**, **Empresa** e **Coordenador**.
 Projeto acadêmico do IFCE. Os documentos de análise (requisitos, casos de uso, diagramas de classes, de interação e de estados) estão em [`docs/`](docs/).
 
+## Integrantes do Grupo
+- Alberto Rian
+- Djalma Marcelo
+- Wendhel Moraes
+
 ## Como rodar
 
 Precisa do **Node.js 22.13 ou superior**.
@@ -88,16 +93,3 @@ Os nomes de classes e métodos são os do diagrama de classes. Cada tela tem, no
 ## Métodos de apoio que não aparecem nos diagramas
 `DocumentoController.listarMeusDocumentos` e `abrirArquivo` (o estudante ver seus documentos e o coordenador abrir o PDF),
 `Documento.buscarPorId`, `buscarPorCandidaturaETipo`, `buscarPorEstudante`, `caminhoDoArquivo`, e `Estagio.buscarPorId`.
-Se o professor perguntar, é só acrescentá-los ao diagrama de classes.
-
-## Divisão do trabalho sugerida
-- **A:** autenticação e vagas (UC01, 02, 03, 07, 08): telas Cadastro, Login, Painel, Buscar Vagas e Minhas Vagas.
-- **B:** candidaturas (UC04, 05, 09): telas Minhas Candidaturas e Candidatos.
-- **C:** documentos e estágio (UC06, 10, 11): telas Meus Documentos, Documentos Pendentes e Estágios.
-
-O back-end já está completo e testado. O trabalho de cada um é revisar a sua fatia no navegador, ajustar o visual e corrigir o que aparecer.
-
-## Para enviar ao professor
-1. `npm run build` em `frontend/` (para o zip já abrir o sistema completo).
-2. Zip da pasta do projeto **sem** `node_modules` e sem `backend/data/*.db`.
-3. No e-mail: o zip, o link do GitHub, as contas de teste e os passos de "Como rodar".
